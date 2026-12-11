@@ -12,3 +12,6 @@
 
 /sg/*
   Cache-Control: public, max-age=604800
+
+/cloud-nine/img/*
+  Cache-Control: public, max-age=604800
